@@ -9,7 +9,9 @@
       "Bash(lsof:*)",
       "Bash(xargs kill -9)",
       "Bash(rm:*)",
-      "Bash(chmod:*)"
+      "Bash(chmod:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)"
     ],
     "deny": [],
     "ask": []

@@ -6,7 +6,8 @@ import BatchResultsTable from '../components/BatchResultsTable';
 import { exportBatchToCSV } from '../utils/csvExport';
 import { sendToWebhook } from '../utils/webhookSender';
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001';
+// API routes are now local to Next.js (no separate backend needed)
+const API_URL = '';
 
 export default function Home() {
   const [loading, setLoading] = useState(false);

@@ -1,0 +1,22 @@
+{
+  "name": "article-checker",
+  "version": "1.0.0",
+  "description": "SEO Article Link Checker - Verifica anchors y target pages en artículos web",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && node index.js",
+    "dev:frontend": "cd frontend && next dev",
+    "build": "cd frontend && next build",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "seo",
+    "link-checker",
+    "article-analyzer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -7,7 +7,7 @@
 
 Herramienta profesional de auditoría SEO para verificar enlaces en artículos web. Analiza anchors, target pages, extrae datos SEO y genera reportes completos. Ideal para agencias SEO, gestores de contenido y especialistas en link building.
 
-[🚀 Demo en Vivo](#) | [📖 Documentación](#características) | [🐛 Reportar Bug](https://github.com/tu-usuario/article-checker/issues)
+[🚀 Demo en Vivo](#) | [📖 Documentación](#características) | [🐛 Reportar Bug](https://github.com/stivenrosales/Article-Checker-Kokolins/issues)
 
 ## ✨ Características
 
@@ -54,8 +54,8 @@ Herramienta profesional de auditoría SEO para verificar enlaces en artículos w
 
 ```bash
 # Clonar repositorio
-git clone https://github.com/tu-usuario/article-checker.git
-cd article-checker
+git clone https://github.com/stivenrosales/Article-Checker-Kokolins.git
+cd Article-Checker-Kokolins
 
 # Instalar dependencias
 npm install
@@ -77,11 +77,11 @@ npm start
 
 ### Vercel (Recomendado - 1 Click)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/tu-usuario/article-checker)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/stivenrosales/Article-Checker-Kokolins)
 
 ### Netlify
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/tu-usuario/article-checker)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/stivenrosales/Article-Checker-Kokolins)
 
 ### Docker
 
@@ -205,7 +205,7 @@ Genera reportes automáticos exportables a CSV o Google Sheets.
 
 ```bash
 # Fork el repositorio
-git clone https://github.com/tu-usuario/article-checker.git
+git clone https://github.com/stivenrosales/Article-Checker-Kokolins.git
 
 # Crear rama
 git checkout -b feature/nueva-funcionalidad
@@ -240,9 +240,8 @@ MIT License - ver [LICENSE](LICENSE) para más detalles.
 
 ## 👤 Autor
 
-**Tu Nombre**
-- GitHub: [@tu-usuario](https://github.com/tu-usuario)
-- LinkedIn: [Tu Perfil](https://linkedin.com/in/tu-perfil)
+**Stiven Rosales**
+- GitHub: [@stivenrosales](https://github.com/stivenrosales)
 
 ## 🌟 Agradecimientos
 
@@ -253,13 +252,13 @@ MIT License - ver [LICENSE](LICENSE) para más detalles.
 
 ## 📈 Stats
 
-![GitHub stars](https://img.shields.io/github/stars/tu-usuario/article-checker?style=social)
-![GitHub forks](https://img.shields.io/github/forks/tu-usuario/article-checker?style=social)
-![GitHub issues](https://img.shields.io/github/issues/tu-usuario/article-checker)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/tu-usuario/article-checker)
+![GitHub stars](https://img.shields.io/github/stars/stivenrosales/Article-Checker-Kokolins?style=social)
+![GitHub forks](https://img.shields.io/github/forks/stivenrosales/Article-Checker-Kokolins?style=social)
+![GitHub issues](https://img.shields.io/github/issues/stivenrosales/Article-Checker-Kokolins)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/stivenrosales/Article-Checker-Kokolins)
 
 ---
 
 **⭐ Si este proyecto te es útil, considera darle una estrella!**
 
-[Reportar Bug](https://github.com/tu-usuario/article-checker/issues) · [Solicitar Feature](https://github.com/tu-usuario/article-checker/issues) · [Contribuir](#contribuir)
+[Reportar Bug](https://github.com/stivenrosales/Article-Checker-Kokolins/issues) · [Solicitar Feature](https://github.com/stivenrosales/Article-Checker-Kokolins/issues) · [Contribuir](#contribuir)
